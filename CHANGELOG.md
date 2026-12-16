@@ -72,6 +72,6 @@
 - «Проверить все» показывает настоящую задержку через сервер.
 - Если у сервера в чужой подписке есть запасные, программа после неудачи сама переходит на запасной.
 
-[2026.12.14]: https://github.com/ITConnectVPN/itconnect/releases/tag/v2026.12.14
-[2026.12.13]: https://github.com/ITConnectVPN/itconnect/releases/tag/v2026.12.13
-[2026.12.03]: https://github.com/ITConnectVPN/itconnect/releases/tag/v2026.12.03
+[2026.12.14]: https://github.com/ITConnectVPN/ITConnectVPN/releases/tag/v2026.12.14
+[2026.12.13]: https://github.com/ITConnectVPN/ITConnectVPN/releases/tag/v2026.12.13
+[2026.12.03]: https://github.com/ITConnectVPN/ITConnectVPN/releases/tag/v2026.12.03

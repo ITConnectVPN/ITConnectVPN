@@ -68,6 +68,6 @@
 - Ключи серверов и пароли.
 - Данные для рекламы и сторонней аналитики.
 
-Если нашли запрос, которого нет в этом списке, напишите в [issue](https://github.com/ITConnectVPN/itconnect/issues) или в бот [@itconnect_app](https://t.me/itconnect_app).
+Если нашли запрос, которого нет в этом списке, напишите в [issue](https://github.com/ITConnectVPN/ITConnectVPN/issues) или в бот [@itconnect_app](https://t.me/itconnect_app).
 
 Обработка персональных данных пользователей сервиса IT Connect (подписка, оплата) описана в [политике](https://itconnect.app/shop/privacy.html).

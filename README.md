@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ITConnectVPN/itconnect/releases/latest"><img src="https://img.shields.io/github/v/release/ITConnectVPN/itconnect?label=%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA&color=b8e04a&labelColor=0c1d18" alt="последний выпуск"></a>
+  <a href="https://github.com/ITConnectVPN/ITConnectVPN/releases/latest"><img src="https://img.shields.io/github/v/release/ITConnectVPN/ITConnectVPN?label=%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA&color=b8e04a&labelColor=0c1d18" alt="последний выпуск"></a>
   <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Mac%20%C2%B7%20Android%20%C2%B7%20TV-0c1d18" alt="Windows, Mac, Android, телевизор">
   <a href="#проверка-сборок"><img src="https://img.shields.io/badge/VirusTotal-%D0%BA%D0%B0%D0%B6%D0%B4%D1%8B%D0%B9%20%D0%B2%D1%8B%D0%BF%D1%83%D1%81%D0%BA-2ea043?labelColor=0c1d18" alt="каждый выпуск проверяется на VirusTotal"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/%D0%BB%D0%B8%D1%86%D0%B5%D0%BD%D0%B7%D0%B8%D1%8F-%D0%B1%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D0%BE-555?labelColor=0c1d18" alt="лицензия: бесплатно, код закрыт"></a>
@@ -56,14 +56,14 @@ IT Connect - VPN-клиент для компьютера, телефона и �
 
 | Устройство | Файл | Требования |
 |---|---|---|
-| **Windows** | [Установщик](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-Setup-windows-x64.exe) · [портативная версия](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-windows-x64-portable.zip) | Windows 10 и 11, 64 бита |
-| **Mac** | [Пакет .pkg](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-macos.pkg) | macOS 12 и новее, Apple или Intel |
-| **Android** | [APK для телефона](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-android-arm64.apk) | Android 8 и новее |
-| **Телевизор** | [Общий APK](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-android-universal.apk) | Android TV и Google TV |
+| **Windows** | [Установщик](https://github.com/ITConnectVPN/ITConnectVPN/releases/latest/download/ITConnect-Setup-windows-x64.exe) · [портативная версия](https://github.com/ITConnectVPN/ITConnectVPN/releases/latest/download/ITConnect-windows-x64-portable.zip) | Windows 10 и 11, 64 бита |
+| **Mac** | [Пакет .pkg](https://github.com/ITConnectVPN/ITConnectVPN/releases/latest/download/ITConnect-macos.pkg) | macOS 12 и новее, Apple или Intel |
+| **Android** | [APK для телефона](https://github.com/ITConnectVPN/ITConnectVPN/releases/latest/download/ITConnect-android-arm64.apk) | Android 8 и новее |
+| **Телевизор** | [Общий APK](https://github.com/ITConnectVPN/ITConnectVPN/releases/latest/download/ITConnect-android-universal.apk) | Android TV и Google TV |
 
 Для Яндекс Станции (Станция Макс, Дуо Макс, ТВ Станция) есть отдельная версия без автообновления - на [itconnect.app](https://itconnect.app/#yandex).
 
-Все выпуски и список изменений - на странице [Releases](https://github.com/ITConnectVPN/itconnect/releases) и в [CHANGELOG.md](CHANGELOG.md). Установленная программа обновляется сама: новая версия приходит в приложение и проверяется по цифровой подписи.
+Все выпуски и список изменений - на странице [Releases](https://github.com/ITConnectVPN/ITConnectVPN/releases) и в [CHANGELOG.md](CHANGELOG.md). Установленная программа обновляется сама: новая версия приходит в приложение и проверяется по цифровой подписи.
 
 <details>
 <summary><b>Как установить на Windows</b></summary>
@@ -199,7 +199,7 @@ IT Connect - VPN-клиент для компьютера, телефона и �
 | Исходный код | закрыт, сборки проверяются на VirusTotal | открыт | у v2rayN открыт, у Happ и v2RayTun закрыт | закрыт |
 | Цена программы | бесплатно | бесплатно | бесплатно, у v2RayTun есть платные функции | платно |
 
-<sub>¹ Программы, которые сами VPN не подключают и адрес не меняют: они работают рядом с вашим VPN, следят за выбранными программами и останавливают их, если VPN оборвался или сменилась страна.<br>² В Hiddify 6.0, на декабрь 2026 года это предварительная версия.<br>Сравнение составлено по описаниям программ и их выпусков на декабрь 2026 года. Нашли неточность - [напишите в issue](https://github.com/ITConnectVPN/itconnect/issues/new/choose), поправим.</sub>
+<sub>¹ Программы, которые сами VPN не подключают и адрес не меняют: они работают рядом с вашим VPN, следят за выбранными программами и останавливают их, если VPN оборвался или сменилась страна.<br>² В Hiddify 6.0, на декабрь 2026 года это предварительная версия.<br>Сравнение составлено по описаниям программ и их выпусков на декабрь 2026 года. Нашли неточность - [напишите в issue](https://github.com/ITConnectVPN/ITConnectVPN/issues/new/choose), поправим.</sub>
 
 У IT Connect пока нет версий для iPhone и Linux. Если они нужны вам, напишите в issue: так проще понять, что делать первым.
 
@@ -263,7 +263,7 @@ IT Connect - VPN-клиент для компьютера, телефона и �
 
 ## Ошибки и предложения
 
-[Создайте issue](https://github.com/ITConnectVPN/itconnect/issues/new/choose) или напишите в бот [@itconnect_app](https://t.me/itconnect_app). Сообщить об уязвимости - по правилам из [SECURITY.md](SECURITY.md). Что программа отправляет в сеть - в [PRIVACY.md](PRIVACY.md).
+[Создайте issue](https://github.com/ITConnectVPN/ITConnectVPN/issues/new/choose) или напишите в бот [@itconnect_app](https://t.me/itconnect_app). Сообщить об уязвимости - по правилам из [SECURITY.md](SECURITY.md). Что программа отправляет в сеть - в [PRIVACY.md](PRIVACY.md).
 
 ## Лицензия
 

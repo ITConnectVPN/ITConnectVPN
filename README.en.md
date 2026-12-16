@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/ITConnectVPN/itconnect/releases/latest"><img src="https://img.shields.io/github/v/release/ITConnectVPN/itconnect?label=release&color=b8e04a&labelColor=0c1d18" alt="latest release"></a>
+  <a href="https://github.com/ITConnectVPN/ITConnectVPN/releases/latest"><img src="https://img.shields.io/github/v/release/ITConnectVPN/ITConnectVPN?label=release&color=b8e04a&labelColor=0c1d18" alt="latest release"></a>
   <img src="https://img.shields.io/badge/Windows%20%C2%B7%20Mac%20%C2%B7%20Android%20%C2%B7%20TV-0c1d18" alt="Windows, Mac, Android, TV">
   <a href="#download"><img src="https://img.shields.io/badge/VirusTotal-every%20release-2ea043?labelColor=0c1d18" alt="every release is checked on VirusTotal"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-free-555?labelColor=0c1d18" alt="license: free, closed source"></a>
@@ -36,16 +36,16 @@
 | Source code | closed, builds checked on VirusTotal | open | v2rayN open; Happ, v2RayTun closed | closed |
 | Price | free | free | free, v2RayTun has paid features | paid |
 
-<sub>¹ Apps that don't connect a VPN or change your IP themselves: they run next to your VPN, watch selected apps and stop them if the VPN drops or the country changes. ² Hiddify 6.0, a pre-release as of December 2026. Based on public descriptions and release notes, December 2026. Spotted a mistake? [Open an issue](https://github.com/ITConnectVPN/itconnect/issues/new/choose).</sub>
+<sub>¹ Apps that don't connect a VPN or change your IP themselves: they run next to your VPN, watch selected apps and stop them if the VPN drops or the country changes. ² Hiddify 6.0, a pre-release as of December 2026. Based on public descriptions and release notes, December 2026. Spotted a mistake? [Open an issue](https://github.com/ITConnectVPN/ITConnectVPN/issues/new/choose).</sub>
 
 ## Download
 
 | Device | File | Requirements |
 |---|---|---|
-| Windows | [Installer](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-Setup-windows-x64.exe) · [portable](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-windows-x64-portable.zip) | Windows 10/11, 64-bit |
-| Mac | [.pkg](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-macos.pkg) | macOS 12+, Apple silicon or Intel |
-| Android | [APK](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-android-arm64.apk) | Android 8+ |
-| TV | [Universal APK](https://github.com/ITConnectVPN/itconnect/releases/latest/download/ITConnect-android-universal.apk) | Android TV, Google TV |
+| Windows | [Installer](https://github.com/ITConnectVPN/ITConnectVPN/releases/latest/download/ITConnect-Setup-windows-x64.exe) · [portable](https://github.com/ITConnectVPN/ITConnectVPN/releases/latest/download/ITConnect-windows-x64-portable.zip) | Windows 10/11, 64-bit |
+| Mac | [.pkg](https://github.com/ITConnectVPN/ITConnectVPN/releases/latest/download/ITConnect-macos.pkg) | macOS 12+, Apple silicon or Intel |
+| Android | [APK](https://github.com/ITConnectVPN/ITConnectVPN/releases/latest/download/ITConnect-android-arm64.apk) | Android 8+ |
+| TV | [Universal APK](https://github.com/ITConnectVPN/ITConnectVPN/releases/latest/download/ITConnect-android-universal.apk) | Android TV, Google TV |
 
 Every release ships `SHA256SUMS.txt` and VirusTotal reports. The Android APK is signed with our key (certificate SHA-256 `7B:EC:C4:E4:D3:2A:94:42:56:52:B2:53:F3:E4:B9:EF:4F:ED:95:65:21:53:6D:92:31:90:97:2D:D6:35:71:16`); in-app updates are signature-checked.
 
