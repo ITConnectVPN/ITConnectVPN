@@ -17,7 +17,7 @@
 - **Service protection.** Pick services (Claude, ChatGPT, Cursor, Figma, exchanges, Telegram or your own apps) and IT Connect lets them out only through a server in a country where they work. Wrong country or VPN down - the service stays offline, everything else keeps working. On Android, protection works while the VPN is on.
 - **Leak check.** IP address, country as seen by the services, IPv6, DNS and time zone.
 - **Split tunneling without editing configs.** Ready modes: everything through the VPN, Russian sites direct, or only the sites that don't open directly go through the VPN. Your own rules for sites, IP addresses and subnets, ports, programs (Windows and Mac) and TCP/UDP: through the VPN, direct or blocked; your rules win over the mode. On Android, either only selected apps use the VPN or all except selected. A LAN switch keeps printers and shared folders off the VPN.
-- **A separate server per program** (Windows and Mac): up to five servers at once, e.g. Claude Code through a personal server, Telegram through another one, a banking app bypassing the VPN.
+- **A separate server per program** (on Android, per app or service): up to five servers at once, e.g. Claude Code through a personal server, Telegram through another one, a banking app bypassing the VPN.
 - **Kill switch, fallback servers (also per protected service), TV pairing by QR code, portable Windows build.**
 
 ## Compared with other clients
@@ -26,7 +26,7 @@
 |---|---|---|---|---|
 | Connects the VPN itself | ✅ | ✅ | ✅ | no |
 | Subscriptions and keys from any provider | ✅ | ✅ | ✅ | no |
-| Separate server per program, several at once | ✅ up to five | no | no | no |
+| Separate server per program, several at once | ✅ up to five, set in the app window | not documented | v2rayN: via routing rules; Happ, v2RayTun: not documented | no |
 | Service goes online only via a suitable country | ✅ | check only ² | no | ✅ freezes the app |
 | Fallback server per service | ✅ | no | no | no |
 | Kill switch | ✅ | ✅ ² | depends on the app | selected apps only |
