@@ -11,7 +11,7 @@
 
 <p align="center"><a href="README.md">Русский</a> · <a href="https://itconnect.app/">Website</a></p>
 
-**IT Connect** is a VPN client for Windows, macOS, Android phones and Android TV. Add a subscription from any VPN provider or a single key, pick a server and press one button. The interface is in Russian.
+**IT Connect** is a VPN client for Windows, macOS, Android phones and Android TV. Add a subscription from any VPN provider or a single key and press one button: the app picks the fastest server, and you can choose another one from the list. The interface is in Russian.
 
 - **Any subscription.** VLESS, VMess, Trojan, Shadowsocks, Hysteria, TUIC, WireGuard and AmneziaWG links; Clash, sing-box and Xray JSON configs. Core: [Xray-core](https://github.com/XTLS/Xray-core), with [mihomo](https://github.com/MetaCubeX/mihomo) as a helper for protocols Xray does not support.
 - **Service protection.** Pick services (Claude, ChatGPT, Cursor, Figma, exchanges, Telegram or your own apps) and IT Connect lets them out only through a server in a country where they work. Wrong country or VPN down - the service stays offline, everything else keeps working. On Android, protection works while the VPN is on.
